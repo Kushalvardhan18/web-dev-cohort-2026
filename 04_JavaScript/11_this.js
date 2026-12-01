@@ -52,3 +52,15 @@ const filmSet ={
     }
 }
 filmSet.prepareProps()
+
+// Detached Methods
+
+const actor = {
+    name:"Ranveer",
+    bow(){
+        return ` ${this.name} takes a bow`
+    }
+}
+
+const detachedBow = actor.bow  // function reference
+console.log(detachedBow()); // this keyword loses its connection to the actor object when you detach the method.
