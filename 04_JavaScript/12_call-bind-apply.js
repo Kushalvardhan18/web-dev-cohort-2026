@@ -48,3 +48,4 @@ const bindReport = reportDelivery.bind(deliveryBoy,"Haridwar","Drop")
 console.log(bindReport())
 
 
+// Call and apply invokes the functions immediately
