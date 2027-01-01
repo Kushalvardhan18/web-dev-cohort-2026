@@ -28,8 +28,13 @@ class Debutant {
 
 const debutant1 = new Debutant("Shubhman")
 const somethingFromLastClass = debutant1.walkOut
-console.log(somethingFromLastClass());  // Output will be function as this sotres only the reference above.
+console.log(somethingFromLastClass());  // Output will be function as this stores only the reference above.
+//  Arrow functions donot have their own this. They capture this from their surrounding scope.
+// Inside the constructor, this refers to debutant1.
 
+// So the arrow function remembers that this.
+
+// Even when you detach the function:
 
 const debutant2 = new Debutant("Vaibhav")
-console.log(debutant1.walkOut === debutant2.walkOut)
+console.log(debutant1.walkOut === debutant2.walkOut)  // False --- Different References
