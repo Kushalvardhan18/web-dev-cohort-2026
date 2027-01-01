@@ -10,19 +10,26 @@ class Cricketer {
     }
 }
 
-const player1 = new Cricketer("Virat", "Batsman") 
+const player1 = new Cricketer("Virat", "Batsman")
 const player2 = new Cricketer("Bumrah", "Bowler")
 
 console.log(player1.hasOwnProperty("name"));
-console.log(typeof Cricketer);
- 
-class Debutant{
-     constructor(name){
+console.log(typeof Cricketer);  // Function -  Behind the scene the classes are the functions in the JS. Classes are syntectic sugar.
+
+class Debutant {
+    constructor(name) {
         this.name = name
-        this.walkout = ()=> `${this.name} walks out to bat for the first time.`
-     }
+        this.walkOut = () => `${this.name} walks out to bat for the first time.`
+    }
+    // walkOut(){
+    //     return `${this.name} walks out to bat for the first time.`
+    // }
 }
 
 const debutant1 = new Debutant("Shubhman")
-const somethingFromLastClass = debutant1.walkout
-console.log(somethingFromLastClass( ));
+const somethingFromLastClass = debutant1.walkOut
+console.log(somethingFromLastClass());  // Output will be function as this sotres only the reference above.
+
+
+const debutant2 = new Debutant("Vaibhav")
+console.log(debutant1.walkOut === debutant2.walkOut)
